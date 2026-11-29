@@ -50040,6 +50040,259 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+              "url": "https://36kr.com/p/4089197345421957?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏",
+              "url": "https://36kr.com/p/4089194455513731?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "鸿鹄未来能源联合创始人&amp;CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4089044870003074?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发",
+              "url": "https://36kr.com/p/4081887385817988?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "中泰聚能CTO彭小舟：一台机器人，两班倒价值 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4087739263072896?f=rss",
+              "date": "2026-11-27"
+            },
+            {
+              "source": "36氪",
+              "title": "何小鹏：机器人交付后首年预计实现良好盈利",
+              "url": "https://36kr.com/newsflashes/4089097945250439?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "《AIGC内容生产行业自律公约》发布",
+              "url": "https://36kr.com/newsflashes/4089015464737153?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
+              "url": "https://36kr.com/newsflashes/4089093439715968?f=rss",
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
+              "url": "https://www.ithome.com/1/034/049.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
+              "url": "https://www.ithome.com/1/034/041.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
+              "url": "https://www.ithome.com/1/034/039.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
+              "url": "https://www.ithome.com/1/034/038.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
+              "url": "https://www.ithome.com/1/034/036.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
+              "url": "https://www.ithome.com/1/034/034.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+              "url": "https://www.ithome.com/1/034/031.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型",
+              "url": "https://www.ithome.com/1/034/016.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
+              "url": "https://www.ithome.com/1/034/015.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "轻轻薄薄：荣耀 Life 自带线充电宝 148 → 108 元，支持 iPhone Air 满速充电",
+              "url": "https://www.ithome.com/1/034/005.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "200亿美元…史上最贵AI自媒体",
+              "url": "https://www.qbitai.com/2026/11/513577.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+              "url": "https://www.qbitai.com/2026/11/513555.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+              "url": "https://www.qbitai.com/2026/11/513535.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+              "url": "https://www.qbitai.com/2026/11/513507.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "最新：黎曼猜想证明通过独立验证！",
+              "url": "https://www.qbitai.com/2026/11/513484.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+              "url": "https://www.qbitai.com/2026/11/513463.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+              "url": "https://www.qbitai.com/2026/11/513428.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+              "url": "https://www.qbitai.com/2026/11/513352.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+              "url": "https://www.qbitai.com/2026/11/513346.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+              "url": "https://www.qbitai.com/2026/11/513320.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "DeepSeek APP突然更新账单，网友：要收费了？",
+              "url": "https://www.qbitai.com/2026/11/513305.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
+              "url": "https://www.qbitai.com/2026/11/513194.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+              "url": "https://huggingface.co/blog/video-trainium3",
+              "date": "Fri, 27 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+              "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+              "date": "Thu, 26 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+              "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+              "date": "Thu, 26 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+              "url": "https://huggingface.co/blog/training-swarms",
+              "date": "Thu, 26 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Where scientists draw the line on AI agents",
+              "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+              "date": "Wed, 25 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "An Indic Voice Agent with CUGA",
+              "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+              "date": "Wed, 25 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+              "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+              "date": "Wed, 25 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "How to build and maintain an agentic evaluation",
+              "url": "https://huggingface.co/blog/agentic-evals",
+              "date": "Mon, 23 No"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
