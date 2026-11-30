@@ -50293,6 +50293,259 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+              "url": "https://36kr.com/p/4090559552748169?f=rss",
+              "date": "2026-11-29"
+            },
+            {
+              "source": "36氪",
+              "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+              "url": "https://36kr.com/p/4089197345421957?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏",
+              "url": "https://36kr.com/p/4089194455513731?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "鸿鹄未来能源联合创始人&amp;CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4089044870003074?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发",
+              "url": "https://36kr.com/p/4081887385817988?f=rss",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "36氪",
+              "title": "中信证券：预计2027年国产芯片将满足更多大型模型的训练和推理需求",
+              "url": "https://36kr.com/newsflashes/4091511082908036?f=rss",
+              "date": "2026-11-30"
+            },
+            {
+              "source": "36氪",
+              "title": "中信证券：算力行业高景气，AI材料持续迭代",
+              "url": "https://36kr.com/newsflashes/4091508596210313?f=rss",
+              "date": "2026-11-30"
+            },
+            {
+              "source": "36氪",
+              "title": "创业板人工智能ETF领涨，资金加仓核心宽基品种",
+              "url": "https://36kr.com/newsflashes/4091506049579397?f=rss",
+              "date": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
+              "url": "https://www.ithome.com/1/034/268.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Claude 拒绝协助，开发者转用本地 AI 继续《GTA 6》PC 移植工作",
+              "url": "https://www.ithome.com/1/034/265.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "挑战英伟达，亚马逊拟向其他企业出售自研 AI 芯片",
+              "url": "https://www.ithome.com/1/034/264.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
+              "url": "https://www.ithome.com/1/034/261.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛科技加入华为鸿图计划；张朝阳庆幸搜狐没做大模型；酷态科 10 号 Ultra 充电器补偿方案落地...",
+              "url": "https://www.ithome.com/1/034/258.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+              "url": "https://www.ithome.com/1/034/243.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+              "url": "https://www.ithome.com/1/034/241.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
+              "url": "https://www.ithome.com/1/034/228.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "闪鳞 11.3L 小机箱 S400AIR 在售：兼容 BKB 与标准 ITX 主板，349 元起",
+              "url": "https://www.ithome.com/1/034/226.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
+              "url": "https://www.ithome.com/1/034/218.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "3年20倍，自动驾驶卡车开始收「复利」",
+              "url": "https://www.qbitai.com/2026/11/513789.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+              "url": "https://www.qbitai.com/2026/11/513767.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+              "url": "https://www.qbitai.com/2026/11/513753.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "腾讯AI赛马：WorkBuddy已立",
+              "url": "https://www.qbitai.com/2026/11/513721.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+              "url": "https://www.qbitai.com/2026/11/513695.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "机器人也有“三折叠”了！明年量产进家庭",
+              "url": "https://www.qbitai.com/2026/11/513654.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL&#8217;26",
+              "url": "https://www.qbitai.com/2026/11/513642.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+              "url": "https://www.qbitai.com/2026/11/513627.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+              "url": "https://www.qbitai.com/2026/11/513611.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "200亿美元…史上最贵AI自媒体",
+              "url": "https://www.qbitai.com/2026/11/513577.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+              "url": "https://www.qbitai.com/2026/11/513555.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+              "url": "https://www.qbitai.com/2026/11/513535.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+              "url": "https://huggingface.co/blog/video-trainium3",
+              "date": "Fri, 27 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+              "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+              "date": "Thu, 26 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+              "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+              "date": "Thu, 26 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+              "url": "https://huggingface.co/blog/training-swarms",
+              "date": "Thu, 26 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Where scientists draw the line on AI agents",
+              "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+              "date": "Wed, 25 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "An Indic Voice Agent with CUGA",
+              "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+              "date": "Wed, 25 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+              "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+              "date": "Wed, 25 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "How to build and maintain an agentic evaluation",
+              "url": "https://huggingface.co/blog/agentic-evals",
+              "date": "Mon, 23 No"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
