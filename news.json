@@ -50546,6 +50546,271 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨特朗普称英伟达将发布全新芯片；人类史上规模最大并购交易，有望年底敲定；美国科技巨头3倍工资抢电工",
+              "url": "https://36kr.com/p/4092914968298246?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "单年下线破百万台，图达通构筑物理AI“感知基座”",
+              "url": "https://36kr.com/p/4091974287850114?f=rss",
+              "date": "2026-11-30"
+            },
+            {
+              "source": "36氪",
+              "title": "一座AI之城的真实进度条",
+              "url": "https://36kr.com/p/4091917985036676?f=rss",
+              "date": "2026-11-30"
+            },
+            {
+              "source": "36氪",
+              "title": "未来不远机器人创始人张翼：从做出来到卖出去 家庭具身智能的商业化拐点 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4091888459037321?f=rss",
+              "date": "2026-11-30"
+            },
+            {
+              "source": "36氪",
+              "title": "硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%",
+              "url": "https://36kr.com/p/4091817594960259?f=rss",
+              "date": "2026-11-30"
+            },
+            {
+              "source": "36氪",
+              "title": "韩国年度出口额首次突破1万亿美元，芯片出口激增",
+              "url": "https://36kr.com/newsflashes/4092947999408646?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "中国银河证券：电网设备板块聚焦AIDC、电力设备、液冷三大方向",
+              "url": "https://36kr.com/newsflashes/4092947040731655?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "穆迪预计明年科技巨头的AI支出超过1万亿美元 贷款机构料面临更大风险",
+              "url": "https://36kr.com/newsflashes/4092946148688642?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "算力传输需求激增，光通信供需两旺",
+              "url": "https://36kr.com/newsflashes/4092945828151808?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "三星部分Galaxy S25智能手机可能面临对美出口禁令，因涉嫌专利侵权",
+              "url": "https://36kr.com/newsflashes/4092925743170057?f=rss",
+              "date": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "比 Arc B390 快约 156%：曝英特尔 Razor Lake-AX 核显性能媲美英伟达 RTX 5070 Ti 笔记本独显",
+              "url": "https://www.ithome.com/1/034/793.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "以色列到 2030 年将拥有包含 20 万块 NVIDIA GPU 的 AI 工厂",
+              "url": "https://www.ithome.com/1/034/754.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "挑战 Photoshop：免费开源图像编辑器 Patchy 登场，PSD 渲染匹配度达 98.7%",
+              "url": "https://www.ithome.com/1/034/792.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "把算力部署到水上，三星重工业瞄准全球首个大型浮式数据中心订单",
+              "url": "https://www.ithome.com/1/034/787.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "日常体验差别不大：曝三星 Galaxy A58 手机沿用 Exynos 1680 芯片，只小幅提升主频",
+              "url": "https://www.ithome.com/1/034/785.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，且这个数字只是“冰山一角”",
+              "url": "https://www.ithome.com/1/034/783.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "前以色列军官创办初创企业，用 AI+ 卫星影像技术提前识别建筑、桥梁坍塌风险",
+              "url": "https://www.ithome.com/1/034/776.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "从提出构想到试验分析，AI 已能自主推进化学发现",
+              "url": "https://www.ithome.com/1/034/774.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌让步：用户不用再为了阻止 AI 训练而关闭搜索历史记录功能",
+              "url": "https://www.ithome.com/1/034/771.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 首席研究官陈信翰警告研究人员：远离可能攻破密码系统的数学难题",
+              "url": "https://www.ithome.com/1/034/769.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前&#8230;",
+              "url": "https://www.qbitai.com/2026/12/514038.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+              "url": "https://www.qbitai.com/2026/11/513962.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+              "url": "https://www.qbitai.com/2026/11/513919.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+              "url": "https://www.qbitai.com/2026/11/513915.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "从&#8221;万物智行&#8221;迈向&#8221;智生万身&#8221;!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+              "url": "https://www.qbitai.com/2026/11/513878.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+              "url": "https://www.qbitai.com/2026/11/513872.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "马斯克围观“Claude攻破RSA”，反转了",
+              "url": "https://www.qbitai.com/2026/11/513838.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+              "url": "https://www.qbitai.com/2026/11/513824.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+              "url": "https://www.qbitai.com/2026/11/513820.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "3年20倍，自动驾驶卡车开始收「复利」",
+              "url": "https://www.qbitai.com/2026/11/513789.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+              "url": "https://www.qbitai.com/2026/11/513767.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+              "url": "https://www.qbitai.com/2026/11/513753.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "State of Open Source on Hugging Face: Fall 2026",
+              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+              "url": "https://huggingface.co/blog/allenai/olmicro",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "AutoFA: Towards Targeted AI Improvement",
+              "url": "https://huggingface.co/blog/nvidia/autofa",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Edge AI in wonderland",
+              "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+              "url": "https://huggingface.co/blog/video-trainium3",
+              "date": "Fri, 27 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+              "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+              "date": "Thu, 26 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+              "url": "https://huggingface.co/blog/training-swarms",
+              "date": "Thu, 26 No"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
