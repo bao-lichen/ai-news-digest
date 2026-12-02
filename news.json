@@ -50811,6 +50811,259 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
+              "url": "https://36kr.com/p/4094325003567625?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "币安的 AI 会劝人少交易吗？我们在曼谷问了何一",
+              "url": "https://36kr.com/p/4093116375368201?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "具身智能，先落在轮子上 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4093524118422281?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "太空算力爆火一年：从哪里来，要到哪里去 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4093547699208713?f=rss",
+              "date": "2026-12-01"
+            },
+            {
+              "source": "36氪",
+              "title": "我国人工智能核心产业规模超1.2万亿元",
+              "url": "https://36kr.com/newsflashes/4094357513961989?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "英伟达与Cerebras合作加快AI智能体推理",
+              "url": "https://36kr.com/newsflashes/4094337673085698?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "AI算力建设催生高端电子树脂需求，多家上市公司抛扩产计划",
+              "url": "https://36kr.com/newsflashes/4094336791118593?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "可灵AI携手杜比，首次将杜比视界引入AI视频生成平台",
+              "url": "https://36kr.com/newsflashes/4094349732872706?f=rss",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家",
+              "url": "https://www.ithome.com/1/035/412.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "美国家长把谷歌告上法庭，要求禁止 Gemini 强制进入课堂",
+              "url": "https://www.ithome.com/1/035/411.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售，消息称售价 299 美元",
+              "url": "https://www.ithome.com/1/035/410.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "告别手敲代码！英伟达高管预言：开源 AI 正掀起一场软件界的“工业革命”",
+              "url": "https://www.ithome.com/1/035/393.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业",
+              "url": "https://www.ithome.com/1/035/385.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "英国政府用 AI 对计算机系统进行安全测试，揪出 1300 多个安全漏洞",
+              "url": "https://www.ithome.com/1/035/405.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Hugging Face 开源生态报告：机器人数据集热度跃居第二，仅次于文本生成",
+              "url": "https://www.ithome.com/1/035/403.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "曾估值超 10 亿美元，破产的 Character.AI 拟以 1000 万美元向匿名竞标者出售 2100 万美国用户的数据",
+              "url": "https://www.ithome.com/1/035/401.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1202：股神巴菲特去世享年 96 岁；曝黄仁勋回归后英伟达考虑全面改革董事会；追觅回应停摆传闻；2026 年十大流行语公布“词元”拿下第一...",
+              "url": "https://www.ithome.com/1/035/397.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "比最初预测高 80%！OpenAI 今年现金消耗预计达 450 亿美元",
+              "url": "https://www.ithome.com/1/035/395.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+              "url": "https://www.qbitai.com/2026/12/514312.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+              "url": "https://www.qbitai.com/2026/12/514239.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+              "url": "https://www.qbitai.com/2026/12/514193.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+              "url": "https://www.qbitai.com/2026/12/514127.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+              "url": "https://www.qbitai.com/2026/12/514115.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+              "url": "https://www.qbitai.com/2026/12/514071.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前&#8230;",
+              "url": "https://www.qbitai.com/2026/12/514038.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+              "url": "https://www.qbitai.com/2026/11/513962.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+              "url": "https://www.qbitai.com/2026/11/513919.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+              "url": "https://www.qbitai.com/2026/11/513915.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "从&#8221;万物智行&#8221;迈向&#8221;智生万身&#8221;!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+              "url": "https://www.qbitai.com/2026/11/513878.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+              "url": "https://www.qbitai.com/2026/11/513872.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+              "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+              "date": "Tue, 01 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+              "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+              "date": "Tue, 01 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "State of Open Source on Hugging Face: Fall 2026",
+              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "AutoFA: Towards Targeted AI Improvement",
+              "url": "https://huggingface.co/blog/nvidia/autofa",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Edge AI in wonderland",
+              "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+              "url": "https://huggingface.co/blog/video-trainium3",
+              "date": "Fri, 27 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+              "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+              "date": "Thu, 26 No"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
