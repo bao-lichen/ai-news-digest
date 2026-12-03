@@ -51064,6 +51064,198 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨可口可乐发文悼念巴菲特，股神曾自曝每天喝5听可乐；2027年电脑数码国补将取消？多平台客服回应；字节剪映系换帅：支颖任负责人",
+              "url": "https://36kr.com/p/4095726358807297?f=rss",
+              "date": "2026-12-03"
+            },
+            {
+              "source": "36氪",
+              "title": "华硕电脑游戏本产品总监陈炼煜：智能体电脑“五维”算力品质助力OPC高效创新 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4095000813502977?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "AI测评长沙城市主理人周小驰：OPC 如何少走弯路？ | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4094926379139846?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "AI营销集成平台实践者李晓燕：AI 出海这门生意，是怎么样放大的 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4094923579015939?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "AI如何重写下一套商业增长逻辑？近100位资深从业者共话 | 灵眸大赏2026“智生”全景议程揭秘",
+              "url": "https://36kr.com/p/4094923018453506?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "千行百业，没有同一个AI | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4094747167146753?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "36氪x高山新域 具身智能产业联盟发布仪式+联盟圆桌“关键问题” | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4093440076268034?f=rss",
+              "date": "2026-12-02"
+            },
+            {
+              "source": "36氪",
+              "title": "OpenAI与SpaceX合作，旗下模型将登陆Grok Build",
+              "url": "https://36kr.com/newsflashes/4095776830980609?f=rss",
+              "date": "2026-12-03"
+            },
+            {
+              "source": "36氪",
+              "title": "中信建投：12月物理AI及机器人有望迎来新催化，流动性改善预期下建议做多",
+              "url": "https://36kr.com/newsflashes/4095783085588994?f=rss",
+              "date": "2026-12-03"
+            },
+            {
+              "source": "36氪",
+              "title": "OpenAI与SpaceX达成协议，允许Grok Build使用其模型",
+              "url": "https://36kr.com/newsflashes/4095769201689349?f=rss",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "OpenAI 与 SpaceX 达成协议，前者 AI 模型将接入 Grok Build",
+              "url": "https://www.ithome.com/1/036/081.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "人类出题用了 5 个月，OpenAI 前沿模型仅用 5 小时攻克英国最难网络安全测试",
+              "url": "https://www.ithome.com/1/036/079.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "一加 Pad Go 2r 平板曝光：联发科 Helio G99 芯片、6GB 内存",
+              "url": "https://www.ithome.com/1/036/078.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软发布 DirectX 12 Agility SDK 1.621，神经渲染推理最高提速 10 倍",
+              "url": "https://www.ithome.com/1/036/073.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "美国无方向盘无踏板自动驾驶车辆联邦法规即将落地，特斯拉 Cybercab 合规路径将明确",
+              "url": "https://www.ithome.com/1/036/072.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+              "url": "https://www.ithome.com/1/036/070.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1203：英伟达黄仁勋首次公开承认有多起婚外情；曝快手开启新一轮大裁员；21.68 万元比亚迪方程豹鲨鱼皮卡上市；中国首次迈入极高人类发展水平...",
+              "url": "https://www.ithome.com/1/036/066.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软发布 DirectStorage 1.4 和 GACL 1.2，游戏纹理最高可压缩 50%",
+              "url": "https://www.ithome.com/1/036/065.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌拟斥资 170 亿美元在佐治亚州新建数据中心园区，加码 AI 算力基建",
+              "url": "https://www.ithome.com/1/036/062.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "金巴尔 · 马斯克称 AI 领域赢家寥寥：如果哥哥埃隆的 SpaceX 与特斯拉合并，就有机会跻身其中",
+              "url": "https://www.ithome.com/1/036/061.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": []
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+              "url": "https://huggingface.co/blog/allenai/molmoweb2",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+              "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Voice Code Bench joins the Open ASR Leaderboard",
+              "url": "https://huggingface.co/blog/voice-code-bench",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+              "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+              "date": "Tue, 01 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "State of Open Source on Hugging Face: Fall 2026",
+              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "AutoFA: Towards Targeted AI Improvement",
+              "url": "https://huggingface.co/blog/nvidia/autofa",
+              "date": "Mon, 30 No"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Edge AI in wonderland",
+              "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+              "date": "Mon, 30 No"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
