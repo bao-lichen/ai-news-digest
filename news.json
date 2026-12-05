@@ -51521,6 +51521,247 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+              "url": "https://36kr.com/p/4097308810003457?f=rss",
+              "date": "2026-12-04"
+            },
+            {
+              "source": "36氪",
+              "title": "独家｜字节Seed首次分享大模型技术思考和路线",
+              "url": "https://36kr.com/p/4096279477109254?f=rss",
+              "date": "2026-12-03"
+            },
+            {
+              "source": "36氪",
+              "title": "圆桌对话：场景为王——具身智能落地文商旅的机遇与困境 | 36氪 2026WISE商业之王大会",
+              "url": "https://36kr.com/p/4096278396961281?f=rss",
+              "date": "2026-12-03"
+            },
+            {
+              "source": "36氪",
+              "title": "美股三大指数集体收跌，英伟达大跌近8%",
+              "url": "https://36kr.com/newsflashes/4098610515412224?f=rss",
+              "date": "2026-12-05"
+            },
+            {
+              "source": "36氪",
+              "title": "美股大型科技股盘前跌多涨少，英伟达跌超4%",
+              "url": "https://36kr.com/newsflashes/4097917105505540?f=rss",
+              "date": "2026-12-04"
+            },
+            {
+              "source": "36氪",
+              "title": "联网问答Agent教育行业版本接入启元机器人生态",
+              "url": "https://36kr.com/newsflashes/4097869805372418?f=rss",
+              "date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+              "url": "https://www.ithome.com/1/037/345.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+              "url": "https://www.ithome.com/1/037/340.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+              "url": "https://www.ithome.com/1/037/338.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
+              "url": "https://www.ithome.com/1/037/335.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
+              "url": "https://www.ithome.com/1/037/333.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
+              "url": "https://www.ithome.com/1/037/329.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+              "url": "https://www.ithome.com/1/037/328.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
+              "url": "https://www.ithome.com/1/037/322.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
+              "url": "https://www.ithome.com/1/037/319.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+              "url": "https://www.ithome.com/1/037/316.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+              "url": "https://www.qbitai.com/2026/12/515055.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+              "url": "https://www.qbitai.com/2026/12/515034.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "坏了，现在连OpenAI也融不到钱了。。。",
+              "url": "https://www.qbitai.com/2026/12/515022.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+              "url": "https://www.qbitai.com/2026/12/515018.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+              "url": "https://www.qbitai.com/2026/12/514970.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+              "url": "https://www.qbitai.com/2026/12/514935.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+              "url": "https://www.qbitai.com/2026/12/514932.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+              "url": "https://www.qbitai.com/2026/12/514926.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+              "url": "https://www.qbitai.com/2026/12/514914.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+              "url": "https://www.qbitai.com/2026/12/514888.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+              "url": "https://www.qbitai.com/2026/12/514860.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+              "url": "https://www.qbitai.com/2026/12/514845.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Ash: a leading Physical AI model built for the edge",
+              "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+              "date": "Fri, 04 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+              "url": "https://huggingface.co/blog/qwen4",
+              "date": "Fri, 04 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+              "url": "https://huggingface.co/blog/allenai/molmo3",
+              "date": "Thu, 03 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+              "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+              "date": "Thu, 03 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+              "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Voice Code Bench joins the Open ASR Leaderboard",
+              "url": "https://huggingface.co/blog/voice-code-bench",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+              "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+              "date": "Tue, 01 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "State of Open Source on Hugging Face: Fall 2026",
+              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+              "date": "Mon, 30 No"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
