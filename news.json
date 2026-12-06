@@ -51762,6 +51762,253 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
+              "url": "https://36kr.com/p/4097714827166729?f=rss",
+              "date": "2026-12-06"
+            },
+            {
+              "source": "36氪",
+              "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+              "url": "https://36kr.com/p/4098629352489990?f=rss",
+              "date": "2026-12-05"
+            },
+            {
+              "source": "36氪",
+              "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+              "url": "https://36kr.com/p/4097308810003457?f=rss",
+              "date": "2026-12-04"
+            },
+            {
+              "source": "36氪",
+              "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+              "url": "https://36kr.com/newsflashes/4100006855361536?f=rss",
+              "date": "2026-12-06"
+            },
+            {
+              "source": "36氪",
+              "title": "YouTube停发纯AI音乐订阅分成，以保护真人音乐人",
+              "url": "https://36kr.com/newsflashes/4098971277706249?f=rss",
+              "date": "2026-12-05"
+            },
+            {
+              "source": "36氪",
+              "title": "SK海力士将在日本新设AI研发中心",
+              "url": "https://36kr.com/newsflashes/4098967181051142?f=rss",
+              "date": "2026-12-05"
+            },
+            {
+              "source": "36氪",
+              "title": "AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人",
+              "url": "https://36kr.com/newsflashes/4098793423996160?f=rss",
+              "date": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
+              "url": "https://www.ithome.com/1/037/591.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理",
+              "url": "https://www.ithome.com/1/037/580.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Viwoods 推出 AiPaper 系列墨水屏阅读器：搭 Carta 1300 面板，可选 8.2/10.65 英寸版本",
+              "url": "https://www.ithome.com/1/037/579.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "我国轻型双模态战斗机 LDMF 模型中国航展首秀：有人、无人双构型，为枭龙的下一代多用途版本",
+              "url": "https://www.ithome.com/1/037/576.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+              "url": "https://www.ithome.com/1/037/572.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "中国首个，哈尔滨工程大学深海机器人研究院成立",
+              "url": "https://www.ithome.com/1/037/570.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
+              "url": "https://www.ithome.com/1/037/567.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "安伯尼克展示品牌旗下首款竖屏骁龙掌机 RG 47G1，搭载骁龙 G1 Gen 2 芯片",
+              "url": "https://www.ithome.com/1/037/565.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "消息称 OpenAI 年化营收约 500 亿美元，增长未达预期",
+              "url": "https://www.ithome.com/1/037/563.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
+              "url": "https://www.ithome.com/1/037/562.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+              "url": "https://www.qbitai.com/2026/12/515552.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+              "url": "https://www.qbitai.com/2026/12/515539.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+              "url": "https://www.qbitai.com/2026/12/515519.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+              "url": "https://www.qbitai.com/2026/12/515507.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "最新研究：失眠怕不是缺维D了",
+              "url": "https://www.qbitai.com/2026/12/515422.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "Claude之父：黄仁勋是个贪婪的人",
+              "url": "https://www.qbitai.com/2026/12/515393.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+              "url": "https://www.qbitai.com/2026/12/515122.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+              "url": "https://www.qbitai.com/2026/12/515109.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+              "url": "https://www.qbitai.com/2026/12/515097.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+              "url": "https://www.qbitai.com/2026/12/515055.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+              "url": "https://www.qbitai.com/2026/12/515034.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "坏了，现在连OpenAI也融不到钱了。。。",
+              "url": "https://www.qbitai.com/2026/12/515022.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Ash: a leading Physical AI model built for the edge",
+              "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+              "date": "Fri, 04 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+              "url": "https://huggingface.co/blog/qwen4",
+              "date": "Fri, 04 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+              "url": "https://huggingface.co/blog/allenai/molmo3",
+              "date": "Thu, 03 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+              "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+              "date": "Thu, 03 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+              "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Voice Code Bench joins the Open ASR Leaderboard",
+              "url": "https://huggingface.co/blog/voice-code-bench",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+              "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+              "date": "Tue, 01 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "State of Open Source on Hugging Face: Fall 2026",
+              "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+              "date": "Mon, 30 No"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
