@@ -52491,6 +52491,253 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
+              "url": "https://36kr.com/p/4104239164556802?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "短剧出海：在没有字节跳动的世界｜深氪",
+              "url": "https://36kr.com/p/4103402185246208?f=rss",
+              "date": "2026-12-08"
+            },
+            {
+              "source": "36氪",
+              "title": "Personal Agent：AI2C 的下一场豪赌",
+              "url": "https://36kr.com/p/4102959453767424?f=rss",
+              "date": "2026-12-08"
+            },
+            {
+              "source": "36氪",
+              "title": "沐曦股份领投数千万元，前华为云副总裁想把语音模型装进几十元的芯片",
+              "url": "https://36kr.com/p/4103077275158280?f=rss",
+              "date": "2026-12-08"
+            },
+            {
+              "source": "36氪",
+              "title": "存储芯片超级周期显现裂痕 分析师预计价格将在一年内见顶",
+              "url": "https://36kr.com/newsflashes/4104276430178054?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "华泰证券：AI或加速全球PQC体系迁移",
+              "url": "https://36kr.com/newsflashes/4104244566836993?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "中信建投：AIDC交付受上游多重瓶颈制约，关注2027-2028年缺口对产业链影响",
+              "url": "https://36kr.com/newsflashes/4104240030549504?f=rss",
+              "date": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "Meta 发布 Muse Ember 1.1 模型：处理商业任务能力提升，成本降低 30%",
+              "url": "https://www.ithome.com/1/038/977.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软总裁史密斯喊话美国政府：应强制对先进 AI 模型开展安全测试",
+              "url": "https://www.ithome.com/1/038/975.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "网友实测 621.47 版英伟达驱动，游戏 1% Lows 帧率最高降幅 18%",
+              "url": "https://www.ithome.com/1/038/971.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 为 Dots 智能体推出专属邮箱，用户可直接通过邮件派发任务",
+              "url": "https://www.ithome.com/1/038/970.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互",
+              "url": "https://www.ithome.com/1/038/969.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "台积电 CEO 魏哲家：无富余晶圆可分配，设备商交付滞后制约 AI 芯片供给",
+              "url": "https://www.ithome.com/1/038/967.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录",
+              "url": "https://www.ithome.com/1/038/957.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Anthropic 收紧安全策略，禁止用户利用 Claude 研究通用加密标准的漏洞",
+              "url": "https://www.ithome.com/1/038/955.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软 AI 掌门人紧急发声：别让 AI 跑得比人类法律还快",
+              "url": "https://www.ithome.com/1/038/947.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机",
+              "url": "https://www.ithome.com/1/038/954.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "倒计时1天！明天一起MEET2027！",
+              "url": "https://www.qbitai.com/2026/12/515992.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+              "url": "https://www.qbitai.com/2026/12/515980.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+              "url": "https://www.qbitai.com/2026/12/515954.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？",
+              "url": "https://www.qbitai.com/2026/12/515936.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+              "url": "https://www.qbitai.com/2026/12/515917.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+              "url": "https://www.qbitai.com/2026/12/515914.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+              "url": "https://www.qbitai.com/2026/12/515904.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+              "url": "https://www.qbitai.com/2026/12/515899.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+              "url": "https://www.qbitai.com/2026/12/515883.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+              "url": "https://www.qbitai.com/2026/12/515849.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+              "url": "https://www.qbitai.com/2026/12/515845.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "评测，正在成为端侧AI的“最后一公里”",
+              "url": "https://www.qbitai.com/2026/12/515814.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+              "url": "https://huggingface.co/blog/allenai/specter3",
+              "date": "Tue, 08 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Post-quantum SSH on the Hub",
+              "url": "https://huggingface.co/blog/ssh-post-quantum",
+              "date": "Tue, 08 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Harness Adapters for All, Now!",
+              "url": "https://huggingface.co/blog/harness-adapters-for-all",
+              "date": "Mon, 07 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Ash: a leading Physical AI model built for the edge",
+              "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+              "date": "Fri, 04 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+              "url": "https://huggingface.co/blog/qwen4",
+              "date": "Fri, 04 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+              "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+              "date": "Thu, 03 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+              "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+              "date": "Wed, 02 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Voice Code Bench joins the Open ASR Leaderboard",
+              "url": "https://huggingface.co/blog/voice-code-bench",
+              "date": "Wed, 02 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
