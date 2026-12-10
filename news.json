@@ -52738,6 +52738,271 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨英伟达将黄仁勋年薪降至1美元；顺丰回应部分网点配合发货骗局；Lululemon宣布退出鞋类业务并裁员",
+              "url": "https://36kr.com/p/4105648910255619?f=rss",
+              "date": "2026-12-10"
+            },
+            {
+              "source": "36氪",
+              "title": "一个人加上AI，从做产品走到做生意｜「了不起的OPC」嘉宾金句",
+              "url": "https://36kr.com/p/4104846075037193?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "从硅谷少年到情感陪伴机器人创业者，他想让机器主动理解人｜36氪首发",
+              "url": "https://36kr.com/p/4104795641234948?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
+              "url": "https://36kr.com/p/4104383594759937?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "消费级扫雪机器人获近2亿元融资，年营收数亿，商用款产品2027年上市｜硬氪首发",
+              "url": "https://36kr.com/p/4102356522059265?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
+              "url": "https://36kr.com/p/4104239164556802?f=rss",
+              "date": "2026-12-09"
+            },
+            {
+              "source": "36氪",
+              "title": "华泰证券：美联储后续利率路径及松紧立场或更多取决于AI融资和流动性风险",
+              "url": "https://36kr.com/newsflashes/4105669009753864?f=rss",
+              "date": "2026-12-10"
+            },
+            {
+              "source": "36氪",
+              "title": "因融资问题，Nscale将暂停建设一个为Anthropic提供算力的大型数据中心",
+              "url": "https://36kr.com/newsflashes/4105650982553088?f=rss",
+              "date": "2026-12-10"
+            },
+            {
+              "source": "36氪",
+              "title": "国泰海通：电网与AI数据中心拉动用铜增长，铜价中枢仍有上修空间",
+              "url": "https://36kr.com/newsflashes/4105650107320070?f=rss",
+              "date": "2026-12-10"
+            },
+            {
+              "source": "36氪",
+              "title": "消费电子领域巨头动作频频，竞逐智能体手机赛道",
+              "url": "https://36kr.com/newsflashes/4105647501264643?f=rss",
+              "date": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "接连遭遇网络攻击，澳大利亚总理呼吁全球共同应对“AI 威胁”",
+              "url": "https://www.ithome.com/1/039/602.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "摩根大通成立 AI 实验室，研发预测价格走势的基础模型",
+              "url": "https://www.ithome.com/1/039/601.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "博通看好 AI 业务前景，CEO 陈福阳称自家芯片正快速抢占英伟达份额",
+              "url": "https://www.ithome.com/1/039/597.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "英伟达信贷支持迟迟未落实，Nscale 暂停为 Anthropic 建设大型数据中心",
+              "url": "https://www.ithome.com/1/039/593.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "纽约州州长霍楚尔：我要借助 AI 进行超 500 项改革",
+              "url": "https://www.ithome.com/1/039/590.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "苹果发布 2026 年美国区 App Store 年度榜单：ChatGPT 连续两年登顶免费 iPhone 应用榜",
+              "url": "https://www.ithome.com/1/039/587.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯片",
+              "url": "https://www.ithome.com/1/039/586.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1210：英伟达将 CEO 黄仁勋年薪降至 1 美元；华为辟谣余承东不再直管 AI 大模型业务；顺丰回应被曝明知骗局仍配合发货；《流浪地球 3》首支片段发布...",
+              "url": "https://www.ithome.com/1/039/585.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 在 ChatGPT 中上线新的干预机制，可自动发出警告并终止有害对话",
+              "url": "https://www.ithome.com/1/039/581.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 公布 ChatGPT 单次查询能耗数据：耗电中位数约 0.33 瓦时",
+              "url": "https://www.ithome.com/1/039/579.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+              "url": "https://www.qbitai.com/2026/12/516225.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+              "url": "https://www.qbitai.com/2026/12/516214.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+              "url": "https://www.qbitai.com/2026/12/516191.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+              "url": "https://www.qbitai.com/2026/12/516185.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+              "url": "https://www.qbitai.com/2026/12/516163.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+              "url": "https://www.qbitai.com/2026/12/516148.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+              "url": "https://www.qbitai.com/2026/12/516144.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+              "url": "https://www.qbitai.com/2026/12/516116.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "千问创作上线HappyWan，首次生成限时免费",
+              "url": "https://www.qbitai.com/2026/12/516091.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "倒计时1天！明天一起MEET2027！",
+              "url": "https://www.qbitai.com/2026/12/515992.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+              "url": "https://www.qbitai.com/2026/12/515980.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+              "url": "https://www.qbitai.com/2026/12/515954.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+              "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+              "date": "Wed, 09 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+              "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+              "date": "Wed, 09 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+              "url": "https://huggingface.co/blog/recall-eval",
+              "date": "Wed, 09 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+              "url": "https://huggingface.co/blog/allenai/specter3",
+              "date": "Tue, 08 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Post-quantum SSH on the Hub",
+              "url": "https://huggingface.co/blog/ssh-post-quantum",
+              "date": "Tue, 08 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Harness Adapters for All, Now!",
+              "url": "https://huggingface.co/blog/harness-adapters-for-all",
+              "date": "Mon, 07 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Ash: a leading Physical AI model built for the edge",
+              "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+              "date": "Fri, 04 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+              "url": "https://huggingface.co/blog/qwen4",
+              "date": "Fri, 04 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
