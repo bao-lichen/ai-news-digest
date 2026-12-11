@@ -53003,6 +53003,271 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "具身智能走进文商旅，新体验如何变成新生意｜「具身&amp;文商旅」分会嘉宾金句",
+              "url": "https://36kr.com/p/4105877387462149?f=rss",
+              "date": "2026-12-10"
+            },
+            {
+              "source": "36氪",
+              "title": "AI进工厂，为什么赢家反而可能是“最传统”的制造企业？",
+              "url": "https://36kr.com/p/4105835986667268?f=rss",
+              "date": "2026-12-10"
+            },
+            {
+              "source": "36氪",
+              "title": "8点1氪丨英伟达将黄仁勋年薪降至1美元；顺丰回应部分网点配合发货骗局；Lululemon宣布退出鞋类业务并裁员",
+              "url": "https://36kr.com/p/4105648910255619?f=rss",
+              "date": "2026-12-10"
+            },
+            {
+              "source": "36氪",
+              "title": "锐智智能启动北交所IPO辅导",
+              "url": "https://36kr.com/newsflashes/4107121732306433?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "中信证券：AI服务器迭代，高端PCB铜箔持续短缺",
+              "url": "https://36kr.com/newsflashes/4107113293022726?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "22只物理AI相关概念股获机构密集调研",
+              "url": "https://36kr.com/newsflashes/4107103482611201?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "报告称，AI造成初级岗位流失，每年或让美国经济损失110亿美元",
+              "url": "https://36kr.com/newsflashes/4107078689588740?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "乘用车零部件产业进入智能化普及阶段",
+              "url": "https://36kr.com/newsflashes/4107091060328199?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "美国德州电网运营商推迟18个人工智能相关开发项目",
+              "url": "https://36kr.com/newsflashes/4107094916335360?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "AI+城市治理加速推进，开辟产业发展新空间",
+              "url": "https://36kr.com/newsflashes/4107070353819138?f=rss",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "通用汽车新专利：自动驾驶帮你应对“乱停车”“停车难”",
+              "url": "https://www.ithome.com/1/040/229.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "曝三星为 Galaxy AI 付费积分设有效期，买多了用不完恐会清零",
+              "url": "https://www.ithome.com/1/040/228.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "14 年谷歌老兵杰夫 · 克林格纳离职：AI 发展太快，难以阻止这种疯狂",
+              "url": "https://www.ithome.com/1/040/224.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "零门槛玩转自动化：谷歌 Chrome 浏览器升级 AI 体验，帮你比价、查资料等",
+              "url": "https://www.ithome.com/1/040/222.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1211：中央定调明年继续“国补”；开源项目 iDroid 在安卓手机上运行 iOS 27；玛莎拉蒂官宣与鸿蒙智行、江淮、引望合作；Xiaomi18 发布...",
+              "url": "https://www.ithome.com/1/040/215.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "“读心术”照进现实：Meta 发布新 AI，扫一下大脑就能还原画面和声音",
+              "url": "https://www.ithome.com/1/040/212.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 砸重金扩充 IPO 筹备团队，有关岗位最高可获 32.5 万美元基本薪酬",
+              "url": "https://www.ithome.com/1/040/211.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌为 Fitbit Air 无屏健身手环推送更新：新增 12 种运动模式、引入游泳心率监测功能",
+              "url": "https://www.ithome.com/1/040/210.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌家居 AI 学会“记事”：记住你家宠物长相，随时调录像帮你寻宠",
+              "url": "https://www.ithome.com/1/040/209.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音，为每个词添加时间戳",
+              "url": "https://www.ithome.com/1/040/207.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+              "url": "https://www.qbitai.com/2026/12/516410.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+              "url": "https://www.qbitai.com/2026/12/516403.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+              "url": "https://www.qbitai.com/2026/12/516393.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+              "url": "https://www.qbitai.com/2026/12/516330.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+              "url": "https://www.qbitai.com/2026/12/516326.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+              "url": "https://www.qbitai.com/2026/12/516318.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+              "url": "https://www.qbitai.com/2026/12/516312.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+              "url": "https://www.qbitai.com/2026/12/516244.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+              "url": "https://www.qbitai.com/2026/12/516225.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+              "url": "https://www.qbitai.com/2026/12/516214.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+              "url": "https://www.qbitai.com/2026/12/516191.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+              "url": "https://www.qbitai.com/2026/12/516185.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "The Open Data Behind Nemotron Models",
+              "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Training the next Olmo with Google Cloud TPUs",
+              "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+              "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Phonon TTS now speaks 15 languages",
+              "url": "https://huggingface.co/blog/phonon-15-languages",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Accelerating Color’s beta development with open models",
+              "url": "https://huggingface.co/blog/color-speech",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+              "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+              "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+              "date": "Wed, 09 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+              "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+              "date": "Wed, 09 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
