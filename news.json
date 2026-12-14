@@ -53750,6 +53750,265 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号",
+              "url": "https://36kr.com/p/4111312497690112?f=rss",
+              "date": "2026-12-14"
+            },
+            {
+              "source": "36氪",
+              "title": "9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈",
+              "url": "https://36kr.com/p/4108550207473416?f=rss",
+              "date": "2026-12-12"
+            },
+            {
+              "source": "36氪",
+              "title": "大模型公司，开始重金雇人省钱",
+              "url": "https://36kr.com/p/4107566854227463?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "在 36氪AI测评圈子，找一群真正在用 AI 的同路人",
+              "url": "https://36kr.com/p/4107482915849735?f=rss",
+              "date": "2026-12-11"
+            },
+            {
+              "source": "36氪",
+              "title": "FFAI计划整体出售整车业务及相关资产",
+              "url": "https://36kr.com/newsflashes/4111352844043777?f=rss",
+              "date": "2026-12-14"
+            },
+            {
+              "source": "36氪",
+              "title": "中信证券：坚定看好物理AI产业发展和投资机会，建议重点关注相关产业链公司",
+              "url": "https://36kr.com/newsflashes/4111338896393735?f=rss",
+              "date": "2026-12-14"
+            },
+            {
+              "source": "36氪",
+              "title": "AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍",
+              "url": "https://36kr.com/newsflashes/4111332023682818?f=rss",
+              "date": "2026-12-14"
+            },
+            {
+              "source": "36氪",
+              "title": "中金：办公Agent竞争转向企业上下文，价值或先在云上兑现",
+              "url": "https://36kr.com/newsflashes/4111332342679047?f=rss",
+              "date": "2026-12-14"
+            },
+            {
+              "source": "36氪",
+              "title": "微软总裁呼吁国会加快推进人工智能监管立法",
+              "url": "https://36kr.com/newsflashes/4111298453915136?f=rss",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "MINIX 推出 ER949-AI Ultra 迷你工作站：192GB 内存，集成 3.8\" 屏显",
+              "url": "https://www.ithome.com/1/041/292.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "“首颗全国产化 DPU 芯片”：益思芯 C3000 成功点亮，采用国产 28nm 制程",
+              "url": "https://www.ithome.com/1/041/287.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行",
+              "url": "https://www.ithome.com/1/041/281.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究",
+              "url": "https://www.ithome.com/1/041/280.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐",
+              "url": "https://www.ithome.com/1/041/278.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量同比降三成；日本相机对华出货量同比腰斩；曝魅族手机用 Flyme 一直需交钱...",
+              "url": "https://www.ithome.com/1/041/277.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心",
+              "url": "https://www.ithome.com/1/041/269.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
+              "url": "https://www.ithome.com/1/041/262.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化",
+              "url": "https://www.ithome.com/1/041/245.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "联想来酷 Lecoo Watch SE 智能手表开售，首发 299 元",
+              "url": "https://www.ithome.com/1/041/239.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027",
+              "url": "https://www.qbitai.com/2026/12/516965.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "2026年度AI十大趋势发布｜量子位智库",
+              "url": "https://www.qbitai.com/2026/12/516918.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+              "url": "https://www.qbitai.com/2026/12/516805.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+              "url": "https://www.qbitai.com/2026/12/516849.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OpenAI证明π与e代数独立，只用21页",
+              "url": "https://www.qbitai.com/2026/12/516837.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+              "url": "https://www.qbitai.com/2026/12/516815.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+              "url": "https://www.qbitai.com/2026/12/516739.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+              "url": "https://www.qbitai.com/2026/12/516705.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+              "url": "https://www.qbitai.com/2026/12/516661.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+              "url": "https://www.qbitai.com/2026/12/516571.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+              "url": "https://www.qbitai.com/2026/12/516558.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+              "url": "https://www.qbitai.com/2026/12/516554.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+              "url": "https://huggingface.co/blog/training-swarms-part-2",
+              "date": "Fri, 11 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+              "url": "https://huggingface.co/blog/hf-s3ream",
+              "date": "Fri, 11 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "The Open Data Behind Nemotron Models",
+              "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Training the next Olmo with Google Cloud TPUs",
+              "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+              "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Phonon TTS now speaks 15 languages",
+              "url": "https://huggingface.co/blog/phonon-15-languages",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Accelerating Color’s beta development with open models",
+              "url": "https://huggingface.co/blog/color-speech",
+              "date": "Thu, 10 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+              "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+              "date": "Thu, 10 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
