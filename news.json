@@ -54268,6 +54268,271 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+              "url": "https://36kr.com/p/4113532254570243?f=rss",
+              "date": "2026-12-15"
+            },
+            {
+              "source": "36氪",
+              "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
+              "url": "https://36kr.com/p/4113309167879683?f=rss",
+              "date": "2026-12-15"
+            },
+            {
+              "source": "36氪",
+              "title": "AI原生公司长啥样？他们造了个Agent，也造了一种新公司",
+              "url": "https://36kr.com/p/4113273202165510?f=rss",
+              "date": "2026-12-15"
+            },
+            {
+              "source": "36氪",
+              "title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」",
+              "url": "https://36kr.com/p/4113239216129792?f=rss",
+              "date": "2026-12-15"
+            },
+            {
+              "source": "36氪",
+              "title": "当「老二次元」下场AI创业：我要做个会说话的智能「痛包」",
+              "url": "https://36kr.com/p/4113230711178758?f=rss",
+              "date": "2026-12-15"
+            },
+            {
+              "source": "36氪",
+              "title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+              "url": "https://36kr.com/p/4113227299129093?f=rss",
+              "date": "2026-12-15"
+            },
+            {
+              "source": "36氪",
+              "title": "字节系创业者，想用AI做个游戏界的「抖音」",
+              "url": "https://36kr.com/p/4113224328201993?f=rss",
+              "date": "2026-12-15"
+            },
+            {
+              "source": "36氪",
+              "title": "得州州长：台积电选定得州布拉索斯县建设新芯片园区",
+              "url": "https://36kr.com/newsflashes/4114181844485636?f=rss",
+              "date": "2026-12-16"
+            },
+            {
+              "source": "36氪",
+              "title": "微软AI助手Copilot周活跃商业用户突破8000万",
+              "url": "https://36kr.com/newsflashes/4114188245665282?f=rss",
+              "date": "2026-12-16"
+            },
+            {
+              "source": "36氪",
+              "title": "Anthropic为Claude Code新增语音对话功能",
+              "url": "https://36kr.com/newsflashes/4114176078759683?f=rss",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
+              "url": "https://www.ithome.com/1/042/549.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
+              "url": "https://www.ithome.com/1/042/546.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+              "url": "https://www.ithome.com/1/042/545.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为",
+              "url": "https://www.ithome.com/1/042/544.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+              "url": "https://www.ithome.com/1/042/543.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Anthropic 呼吁各国明年立法，强制先进 AI 模型接受独立机构驻场安全评估",
+              "url": "https://www.ithome.com/1/042/539.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "新型自复制病毒盯上 AI 编程助手，改个配置文件就能到处传染",
+              "url": "https://www.ithome.com/1/042/538.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "能开口聊天了，Anthropic 为 Claude Code 推出语音对话功能",
+              "url": "https://www.ithome.com/1/042/535.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
+              "url": "https://www.ithome.com/1/042/533.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "帮植物更卖力地“吃掉”二氧化碳：谷歌 Gemini 4 改造细菌固碳酶，最快提速 1.37 倍",
+              "url": "https://www.ithome.com/1/042/517.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+              "url": "https://www.qbitai.com/2026/12/517503.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+              "url": "https://www.qbitai.com/2026/12/517395.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "国产超节点，“旗舰”来了！",
+              "url": "https://www.qbitai.com/2026/12/517388.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+              "url": "https://www.qbitai.com/2026/12/517377.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+              "url": "https://www.qbitai.com/2026/12/517350.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+              "url": "https://www.qbitai.com/2026/12/517336.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+              "url": "https://www.qbitai.com/2026/12/517316.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+              "url": "https://www.qbitai.com/2026/12/517305.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+              "url": "https://www.qbitai.com/2026/12/517293.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+              "url": "https://www.qbitai.com/2026/12/517263.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+              "url": "https://www.qbitai.com/2026/12/517224.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+              "url": "https://www.qbitai.com/2026/12/517194.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+              "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+              "date": "Tue, 15 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+              "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+              "date": "Tue, 15 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+              "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+              "date": "Tue, 15 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+              "url": "https://huggingface.co/blog/diffusersjs",
+              "date": "Tue, 15 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+              "url": "https://huggingface.co/blog/phonon-small",
+              "date": "Tue, 15 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+              "url": "https://huggingface.co/blog/training-swarms-part-2",
+              "date": "Fri, 11 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+              "url": "https://huggingface.co/blog/hf-s3ream",
+              "date": "Fri, 11 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Training the next Olmo with Google Cloud TPUs",
+              "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+              "date": "Thu, 10 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
