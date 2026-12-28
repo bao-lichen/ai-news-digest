@@ -57346,6 +57346,253 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发",
+              "url": "https://36kr.com/p/4125824482087425?f=rss",
+              "date": "2026-12-26"
+            },
+            {
+              "source": "36氪",
+              "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+              "url": "https://36kr.com/p/4128351926904585?f=rss",
+              "date": "2026-12-26"
+            },
+            {
+              "source": "36氪",
+              "title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发",
+              "url": "https://36kr.com/p/4126212773829120?f=rss",
+              "date": "2026-12-25"
+            },
+            {
+              "source": "36氪",
+              "title": "36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告",
+              "url": "https://36kr.com/p/4127277360454149?f=rss",
+              "date": "2026-12-25"
+            },
+            {
+              "source": "36氪",
+              "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
+              "url": "https://36kr.com/p/4121576025231369?f=rss",
+              "date": "2026-12-25"
+            },
+            {
+              "source": "36氪",
+              "title": "深演智能：与BytePlus联合推出面向TikTok的海外社交媒体AI营销解决方案",
+              "url": "https://36kr.com/newsflashes/4131133310674692?f=rss",
+              "date": "2026-12-28"
+            },
+            {
+              "source": "36氪",
+              "title": "纳德拉主张限制智能体的系统访问权限",
+              "url": "https://36kr.com/newsflashes/4131116851701248?f=rss",
+              "date": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
+              "url": "https://www.ithome.com/1/048/292.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "消息称三星电子将废除软件能力认证考试，员工评价转向 AI 应用能力",
+              "url": "https://www.ithome.com/1/048/288.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车",
+              "url": "https://www.ithome.com/1/048/287.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
+              "url": "https://www.ithome.com/1/048/285.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "英特尔 Linux 显卡驱动“战未来”提速：Mesa 26.3 默认启用 Jay 编译器，游戏与 Vulkan AI 性能双提升",
+              "url": "https://www.ithome.com/1/048/281.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+              "url": "https://www.ithome.com/1/048/280.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
+              "url": "https://www.ithome.com/1/048/279.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+              "url": "https://www.ithome.com/1/048/274.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+              "url": "https://www.ithome.com/1/048/271.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
+              "url": "https://www.ithome.com/1/048/269.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+              "url": "https://www.qbitai.com/2026/12/519877.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+              "url": "https://www.qbitai.com/2026/12/519851.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+              "url": "https://www.qbitai.com/2026/12/519825.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+              "url": "https://www.qbitai.com/2026/12/519838.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，AI解决马桶水溅屁股难题",
+              "url": "https://www.qbitai.com/2026/12/519809.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+              "url": "https://www.qbitai.com/2026/12/519794.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+              "url": "https://www.qbitai.com/2026/12/519737.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+              "url": "https://www.qbitai.com/2026/12/519715.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OpenAI要办学校了，年薪270万招六边形校长",
+              "url": "https://www.qbitai.com/2026/12/519708.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+              "url": "https://www.qbitai.com/2026/12/519693.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+              "url": "https://www.qbitai.com/2026/12/519664.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+              "url": "https://www.qbitai.com/2026/12/519644.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+              "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+              "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+              "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+              "date": "Fri, 18 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+              "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "SmolSwarm: learning to collaborate through self-distillation",
+              "url": "https://huggingface.co/blog/smolswarm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Hugging Face Memo Series",
+              "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+              "date": "Wed, 16 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
