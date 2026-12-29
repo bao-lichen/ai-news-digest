@@ -57593,6 +57593,271 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议",
+              "url": "https://36kr.com/p/4132535926433283?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "库卡联合和意精工发布移动式多功能智能工作站，瞄准铸件后处理痛点｜最前线",
+              "url": "https://36kr.com/p/4131904196486665?f=rss",
+              "date": "2026-12-28"
+            },
+            {
+              "source": "36氪",
+              "title": "字节番茄系版图再扩大，海内外短剧业务完成整合",
+              "url": "https://36kr.com/p/4131651264226823?f=rss",
+              "date": "2026-12-28"
+            },
+            {
+              "source": "36氪",
+              "title": "硬氪首发丨WonderMind获数百万美元A轮融资，出海印尼做“线下小班+AI课后辅导”",
+              "url": "https://36kr.com/p/4131608376600067?f=rss",
+              "date": "2026-12-28"
+            },
+            {
+              "source": "36氪",
+              "title": "优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线",
+              "url": "https://36kr.com/p/4131369112790528?f=rss",
+              "date": "2026-12-28"
+            },
+            {
+              "source": "36氪",
+              "title": "红杉押注，MirroS累计完成超亿美元融资：用代码重写物理世界｜智能涌现首发",
+              "url": "https://36kr.com/p/4131289995912713?f=rss",
+              "date": "2026-12-28"
+            },
+            {
+              "source": "36氪",
+              "title": "灵巧手成机器人领域高增长赛道，15只概念股获3家及以上机构评级",
+              "url": "https://36kr.com/newsflashes/4132594827240968?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "英国监管机构警告消费者：切勿与AI智能体分享银行账户信息",
+              "url": "https://36kr.com/newsflashes/4132580165478151?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "“橡鹿机器人”获数亿元新融资，融资总额超1亿美元",
+              "url": "https://36kr.com/newsflashes/4132585264752390?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "工具方变身竞争者，AI制药产业链合作格局生变",
+              "url": "https://36kr.com/newsflashes/4132570564486918?f=rss",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
+              "url": "https://www.ithome.com/1/048/836.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug",
+              "url": "https://www.ithome.com/1/048/830.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
+              "url": "https://www.ithome.com/1/048/827.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
+              "url": "https://www.ithome.com/1/048/825.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
+              "url": "https://www.ithome.com/1/048/822.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩",
+              "url": "https://www.ithome.com/1/048/818.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "vivo Pad FE 平板曝光：紫光展锐 T7300 芯片、4GB 内存、15W 有线充电",
+              "url": "https://www.ithome.com/1/048/816.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放",
+              "url": "https://www.ithome.com/1/048/815.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新",
+              "url": "https://www.ithome.com/1/048/814.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+              "url": "https://www.ithome.com/1/048/808.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+              "url": "https://www.qbitai.com/2026/12/519961.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+              "url": "https://www.qbitai.com/2026/12/519945.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+              "url": "https://www.qbitai.com/2026/12/519915.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+              "url": "https://www.qbitai.com/2026/12/519897.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+              "url": "https://www.qbitai.com/2026/12/519893.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+              "url": "https://www.qbitai.com/2026/12/519889.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+              "url": "https://www.qbitai.com/2026/12/519877.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+              "url": "https://www.qbitai.com/2026/12/519851.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+              "url": "https://www.qbitai.com/2026/12/519825.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+              "url": "https://www.qbitai.com/2026/12/519838.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "刚刚，AI解决马桶水溅屁股难题",
+              "url": "https://www.qbitai.com/2026/12/519809.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+              "url": "https://www.qbitai.com/2026/12/519794.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+              "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+              "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+              "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+              "date": "Fri, 18 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+              "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "SmolSwarm: learning to collaborate through self-distillation",
+              "url": "https://huggingface.co/blog/smolswarm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Hugging Face Memo Series",
+              "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+              "date": "Wed, 16 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
