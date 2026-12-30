@@ -57858,6 +57858,259 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
+              "url": "https://36kr.com/p/4133946246620680?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+              "url": "https://36kr.com/p/4133201263732232?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发",
+              "url": "https://36kr.com/p/4133152528492289?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "玩家不按剧本走，AI游戏怎么接招？",
+              "url": "https://36kr.com/p/4133022027245058?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "从游戏出发，AI时代的下一门生意在哪？| 年终特稿",
+              "url": "https://36kr.com/p/4132926415759105?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "Meta首席人工智能官就有关AI的争议言论致歉",
+              "url": "https://36kr.com/newsflashes/4133969371473669?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "澜起科技量产两款客户端PMIC产品，拓展内存模组配套芯片布局",
+              "url": "https://36kr.com/newsflashes/4133981874906888?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "英伟达客户加速多元化采购，谷歌和AMD芯片竞争力上升",
+              "url": "https://36kr.com/newsflashes/4133960114366213?f=rss",
+              "date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
+              "url": "https://www.ithome.com/1/049/461.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+              "url": "https://www.ithome.com/1/049/456.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌承认旗下两款最强 Gemini 4 AI 模型被盗，曝 FBI 介入调查",
+              "url": "https://www.ithome.com/1/049/450.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证",
+              "url": "https://www.ithome.com/1/049/449.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+              "url": "https://www.ithome.com/1/049/448.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+              "url": "https://www.ithome.com/1/049/446.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应称部分言论遭断章取义",
+              "url": "https://www.ithome.com/1/049/445.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
+              "url": "https://www.ithome.com/1/049/444.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+              "url": "https://www.ithome.com/1/049/442.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+              "url": "https://www.ithome.com/1/049/437.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+              "url": "https://www.qbitai.com/2026/12/520070.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+              "url": "https://www.qbitai.com/2026/12/520049.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+              "url": "https://www.qbitai.com/2026/12/520043.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+              "url": "https://www.qbitai.com/2026/12/520014.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+              "url": "https://www.qbitai.com/2026/12/519988.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+              "url": "https://www.qbitai.com/2026/12/519961.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+              "url": "https://www.qbitai.com/2026/12/519945.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+              "url": "https://www.qbitai.com/2026/12/519915.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+              "url": "https://www.qbitai.com/2026/12/519897.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+              "url": "https://www.qbitai.com/2026/12/519893.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+              "url": "https://www.qbitai.com/2026/12/519889.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+              "url": "https://www.qbitai.com/2026/12/519877.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+              "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+              "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+              "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+              "date": "Fri, 18 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+              "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "SmolSwarm: learning to collaborate through self-distillation",
+              "url": "https://huggingface.co/blog/smolswarm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Hugging Face Memo Series",
+              "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+              "date": "Wed, 16 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
