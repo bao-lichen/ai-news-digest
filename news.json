@@ -58111,6 +58111,271 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+              "url": "https://36kr.com/p/4134662244574726?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
+              "url": "https://36kr.com/p/4127139571833353?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
+              "url": "https://36kr.com/p/4134121137939972?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+              "url": "https://36kr.com/p/4124254097051912?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
+              "url": "https://36kr.com/p/4133946246620680?f=rss",
+              "date": "2026-12-30"
+            },
+            {
+              "source": "36氪",
+              "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+              "url": "https://36kr.com/p/4133201263732232?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发",
+              "url": "https://36kr.com/p/4133152528492289?f=rss",
+              "date": "2026-12-29"
+            },
+            {
+              "source": "36氪",
+              "title": "中信证券：建议关注AI硬件创新带动的端侧芯片需求增长",
+              "url": "https://36kr.com/newsflashes/4135413291165193?f=rss",
+              "date": "2026-12-31"
+            },
+            {
+              "source": "36氪",
+              "title": "材料厂商与机器人企业双向奔赴，轻量化材料规模化临界点或在2028年",
+              "url": "https://36kr.com/newsflashes/4135395327747593?f=rss",
+              "date": "2026-12-31"
+            },
+            {
+              "source": "36氪",
+              "title": "谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性",
+              "url": "https://36kr.com/newsflashes/4135394625660424?f=rss",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "用 AI 给 AI 降温：英伟达“智能水枪”专利曝光，专治服务器局部发烧",
+              "url": "https://www.ithome.com/1/050/082.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "背面类 iPhone Air 设计：HMD G55 Pro 手机曝光，7000mAh 打破自家纪录",
+              "url": "https://www.ithome.com/1/050/080.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成",
+              "url": "https://www.ithome.com/1/050/078.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
+              "url": "https://www.ithome.com/1/050/077.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”",
+              "url": "https://www.ithome.com/1/050/076.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位",
+              "url": "https://www.ithome.com/1/050/075.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”",
+              "url": "https://www.ithome.com/1/050/073.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...",
+              "url": "https://www.ithome.com/1/050/071.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32",
+              "url": "https://www.ithome.com/1/050/070.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
+              "url": "https://www.ithome.com/1/050/069.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+              "url": "https://www.qbitai.com/2026/12/520116.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+              "url": "https://www.qbitai.com/2026/12/520106.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+              "url": "https://www.qbitai.com/2026/12/520099.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+              "url": "https://www.qbitai.com/2026/12/520088.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+              "url": "https://www.qbitai.com/2026/12/520085.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+              "url": "https://www.qbitai.com/2026/12/520070.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+              "url": "https://www.qbitai.com/2026/12/520049.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+              "url": "https://www.qbitai.com/2026/12/520043.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+              "url": "https://www.qbitai.com/2026/12/520014.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+              "url": "https://www.qbitai.com/2026/12/519988.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+              "url": "https://www.qbitai.com/2026/12/519961.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+              "url": "https://www.qbitai.com/2026/12/519952.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+              "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+              "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+              "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+              "date": "Fri, 18 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+              "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "SmolSwarm: learning to collaborate through self-distillation",
+              "url": "https://huggingface.co/blog/smolswarm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Hugging Face Memo Series",
+              "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+              "date": "Wed, 16 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
