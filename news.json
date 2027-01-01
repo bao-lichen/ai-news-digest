@@ -58376,6 +58376,241 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "2027年，很可能是AI游戏元年？| 游戏风向标",
+              "url": "https://36kr.com/p/4135869922961152?f=rss",
+              "date": "2026-12-31"
+            },
+            {
+              "source": "36氪",
+              "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+              "url": "https://36kr.com/p/3929011297746054?f=rss",
+              "date": "2026-12-31"
+            },
+            {
+              "source": "36氪",
+              "title": "加速的、失重的，追赶AI的这一年",
+              "url": "https://36kr.com/p/4135521755801346?f=rss",
+              "date": "2026-12-31"
+            },
+            {
+              "source": "36氪",
+              "title": "超图软件：2026年新签涉AI技术/产品订单1.7亿元",
+              "url": "https://36kr.com/newsflashes/4136113803404803?f=rss",
+              "date": "2026-12-31"
+            },
+            {
+              "source": "36氪",
+              "title": "智能戒指制造商Oura提交空白招股书，21亿美元IPO重启在即",
+              "url": "https://36kr.com/newsflashes/4136076099462659?f=rss",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己",
+              "url": "https://www.ithome.com/1/050/686.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+              "url": "https://www.ithome.com/1/050/682.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+              "url": "https://www.ithome.com/1/050/681.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
+              "url": "https://www.ithome.com/1/050/675.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+              "url": "https://www.ithome.com/1/050/668.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+              "url": "https://www.ithome.com/1/050/665.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
+              "url": "https://www.ithome.com/1/050/660.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
+              "url": "https://www.ithome.com/1/050/653.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+              "url": "https://www.ithome.com/1/050/652.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
+              "url": "https://www.ithome.com/1/050/651.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+              "url": "https://www.qbitai.com/2026/12/520409.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+              "url": "https://www.qbitai.com/2026/12/520392.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+              "url": "https://www.qbitai.com/2026/12/520317.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+              "url": "https://www.qbitai.com/2026/12/520306.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+              "url": "https://www.qbitai.com/2026/12/520277.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+              "url": "https://www.qbitai.com/2026/12/520260.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+              "url": "https://www.qbitai.com/2026/12/520127.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+              "url": "https://www.qbitai.com/2026/12/520116.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+              "url": "https://www.qbitai.com/2026/12/520106.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+              "url": "https://www.qbitai.com/2026/12/520099.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+              "url": "https://www.qbitai.com/2026/12/520088.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+              "url": "https://www.qbitai.com/2026/12/520085.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+              "url": "https://huggingface.co/blog/agentic-resource-discovery",
+              "date": "Wed, 30 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+              "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+              "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+              "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+              "date": "Fri, 18 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+              "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "SmolSwarm: learning to collaborate through self-distillation",
+              "url": "https://huggingface.co/blog/smolswarm",
+              "date": "Thu, 17 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
