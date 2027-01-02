@@ -58611,6 +58611,229 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "name": "36氪",
+          "articles": [
+            {
+              "source": "36氪",
+              "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+              "url": "https://36kr.com/p/4137839154292482?f=rss",
+              "date": "2027-01-02"
+            },
+            {
+              "source": "36氪",
+              "title": "2027年，很可能是AI游戏元年？| 游戏风向标",
+              "url": "https://36kr.com/p/4135869922961152?f=rss",
+              "date": "2026-12-31"
+            },
+            {
+              "source": "36氪",
+              "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+              "url": "https://36kr.com/p/3929011297746054?f=rss",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "source": "IT之家",
+              "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+              "url": "https://www.ithome.com/1/050/858.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+              "url": "https://www.ithome.com/1/050/853.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+              "url": "https://www.ithome.com/1/050/843.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
+              "url": "https://www.ithome.com/1/050/841.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+              "url": "https://www.ithome.com/1/050/840.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
+              "url": "https://www.ithome.com/1/050/831.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+              "url": "https://www.ithome.com/1/050/822.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
+              "url": "https://www.ithome.com/1/050/820.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "联想全新 Legion Go Bean 掌机实物图曝光，基于高通 SG6150P 芯片",
+              "url": "https://www.ithome.com/1/050/818.htm",
+              "date": ""
+            },
+            {
+              "source": "IT之家",
+              "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+              "url": "https://www.ithome.com/1/050/817.htm",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "量子位",
+          "articles": [
+            {
+              "source": "量子位",
+              "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+              "url": "https://www.qbitai.com/2027/01/520632.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "把AI训疯的研究，顶会ICLR给全满分",
+              "url": "https://www.qbitai.com/2027/01/520618.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+              "url": "https://www.qbitai.com/2027/01/520603.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+              "url": "https://www.qbitai.com/2027/01/520542.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "OpenAI也在偷偷回传用户隐私数据……",
+              "url": "https://www.qbitai.com/2027/01/520518.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+              "url": "https://www.qbitai.com/2027/01/520502.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+              "url": "https://www.qbitai.com/2027/01/520456.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+              "url": "https://www.qbitai.com/2026/12/520409.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+              "url": "https://www.qbitai.com/2026/12/520392.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+              "url": "https://www.qbitai.com/2026/12/520317.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+              "url": "https://www.qbitai.com/2026/12/520306.html",
+              "date": ""
+            },
+            {
+              "source": "量子位",
+              "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+              "url": "https://www.qbitai.com/2026/12/520277.html",
+              "date": ""
+            }
+          ]
+        },
+        {
+          "name": "HuggingFace",
+          "articles": [
+            {
+              "source": "HuggingFace",
+              "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+              "url": "https://huggingface.co/blog/agentic-resource-discovery",
+              "date": "Thu, 31 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+              "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+              "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+              "date": "Mon, 21 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+              "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+              "date": "Fri, 18 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+              "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "date": "Thu, 17 De"
+            },
+            {
+              "source": "HuggingFace",
+              "title": "SmolSwarm: learning to collaborate through self-distillation",
+              "url": "https://huggingface.co/blog/smolswarm",
+              "date": "Thu, 17 De"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
